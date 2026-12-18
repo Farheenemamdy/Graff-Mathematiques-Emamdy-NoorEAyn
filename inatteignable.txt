@@ -1,0 +1,4 @@
+# Les sommets D et E ne sont pas accessibles depuis A
+A B 3
+B C 2
+D E 1

@@ -1,0 +1,3 @@
+Paris	Lyon	2.5
+Lyon	Nice	-1,5
+Paris	Nice	4

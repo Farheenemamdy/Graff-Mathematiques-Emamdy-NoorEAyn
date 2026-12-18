@@ -1,0 +1,5 @@
+# Nœuds numériques, séparés par des tabulations, avec un poids négatif
+1	2	4
+2	3	-1
+1	3	5
+3	4	2
